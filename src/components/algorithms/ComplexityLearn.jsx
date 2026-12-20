@@ -42,8 +42,13 @@ function Classes() {
                             </span>
                         )}
                     </div>
-                    <p className="text-sm font-medium mb-1.5" style={{ color: c.color }}>
-                        {c.mood}
+                    <p className="text-sm font-medium text-text mb-1.5 flex items-center gap-1.5">
+                        <span
+                            aria-hidden="true"
+                            className="h-2 w-2 rounded-full shrink-0"
+                            style={{ background: c.color }}
+                        />
+                        <span>{c.mood}</span>
                     </p>
                     <p className="text-base font-medium text-text">{c.tagline}</p>
                     <p className="text-sm text-muted mt-1.5 leading-relaxed">
