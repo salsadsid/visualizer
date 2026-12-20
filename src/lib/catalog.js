@@ -9,7 +9,7 @@ export const SECTIONS = {
         id: "algorithms",
         path: "/algorithms",
         name: "Algorithms",
-        updatedAt: "2026-09-19",
+        updatedAt: "2026-12-20",
     },
 };
 
@@ -113,7 +113,7 @@ export const TOOLS = {
         description:
             "Compare Bubble, Selection, Insertion and Counting sort side by side. Step through each with animated bars, live variables and synced pseudocode.",
         teaches: ["bubble sort", "selection sort", "insertion sort", "counting sort", "comparing sorting algorithms"],
-        updatedAt: "2026-09-20",
+        updatedAt: "2026-12-20",
         group: "Sorting & techniques",
         pathOrder: 3,
         card: {
@@ -166,7 +166,7 @@ export const SORT_PAGES = {
             tool: "sorting",
             text: "Bubble sort makes lots of small swaps. Next, watch a sort that looks first and makes at most one swap per pass.",
         },
-        updatedAt: "2026-09-27",
+        updatedAt: "2026-12-20",
     },
     "selection-sort": {
         id: "selection-sort",
@@ -190,7 +190,7 @@ export const SORT_PAGES = {
             tool: "sorting",
             text: "Selection sort does the same work whatever you give it. Next, meet a sort that gets faster the closer your list already is to sorted.",
         },
-        updatedAt: "2026-09-27",
+        updatedAt: "2026-12-20",
     },
     "insertion-sort": {
         id: "insertion-sort",
@@ -214,7 +214,7 @@ export const SORT_PAGES = {
             tool: "sorting",
             text: "Every sort so far works by comparing values. Next, watch one that never compares anything and just counts.",
         },
-        updatedAt: "2026-09-27",
+        updatedAt: "2026-12-20",
     },
     "counting-sort": {
         id: "counting-sort",
@@ -238,7 +238,7 @@ export const SORT_PAGES = {
             tool: "arrays",
             text: "Sorting works on a single row of values. Next, see what changes when your data has rows and columns.",
         },
-        updatedAt: "2026-10-25",
+        updatedAt: "2026-12-20",
     },
 };
 
@@ -536,8 +536,8 @@ export const PLANNED = [
 export const plannedIn = (section) => PLANNED.filter((topic) => topic.section === section);
 
 const STATIC_PAGES = [
-    { path: "/", updatedAt: "2026-10-20", changeFrequency: "weekly", priority: 1.0 },
-    { path: "/roadmap", updatedAt: "2026-09-19", changeFrequency: "monthly", priority: 0.5 },
+    { path: "/", updatedAt: "2026-12-20", changeFrequency: "weekly", priority: 1.0 },
+    { path: "/roadmap", updatedAt: "2026-12-20", changeFrequency: "monthly", priority: 0.5 },
 ];
 
 export function sitemapEntries() {
