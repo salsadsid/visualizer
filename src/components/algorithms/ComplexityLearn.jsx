@@ -42,9 +42,7 @@ function Classes() {
                             </span>
                         )}
                     </div>
-                    <p className="text-sm font-medium mb-1.5" style={{ color: c.color }}>
-                        {c.mood}
-                    </p>
+                    <p className="text-sm font-medium text-text mb-1.5">{c.mood}</p>
                     <p className="text-base font-medium text-text">{c.tagline}</p>
                     <p className="text-sm text-muted mt-1.5 leading-relaxed">
                         <span className="text-subtle">🧠 </span>
